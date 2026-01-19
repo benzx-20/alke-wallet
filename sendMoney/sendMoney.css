@@ -1,0 +1,40 @@
+/* Estilos para la sección de transferencias */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+#sendMoneyContainer {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Botones */
+#btnTransferir,
+#btnVolver {
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #ffffff;
+    transition: all 0.2s;
+    align-items: center;
+    gap: 8px;
+}
+
+button:hover,
+#btnVolver:hover {
+    background: #eef2f7;
+    transform: translateY(-2px);
+    color: #667eea;
+}
